@@ -340,6 +340,7 @@ C A Small Favor|QID|94907|M|26.61,47.76|Z|2548; Riverglades|U|268646|N|Climb the
 C Saving Marshal Ryan|QID|94887|M|26.15,40.8|Z|2548; Riverglades|N|Find Marshal Ryan in the north of the Shroud and talk to him.|
 t Saving Marshal Ryan|QID|94887|M|26.15,40.8|Z|2548; Riverglades|N|To Marshal Ryan, in the north of the Shroud.|
 A Dying Wish|QID|94892|PRE|94887|M|26.15,40.8|Z|2548; Riverglades|N|From Marshal Ryan.|
+* Field Marshal's Log|PRE|94887|U|267256|M|26.15,40.8|Z|2548; Riverglades|N|Destroy the grey Field Marshal's Log that Demar Brant gave you, it is useless and wastes precious bag space.|
 C Carving a Path|QID|94889|M|28.3,43.1|Z|2548; Riverglades|N|Kill 8 Twilight Fanatics, 8 Twilight Corrupters and 8 Twilight Champions in the Twilight's Shroud.|US|
 C A Miner Problem|QID|96015|M|27.7,36.8;27.17,35.18|CS|Z|2548; Riverglades|N|Enter the cave north of the Shroud and kill 5 Ogre Miners and 5 Twilight Subjugators.|
 T No Soldier Left Behind|QID|94888|M|30.71,49.06|Z|2548; Riverglades|N|To Sergeant Riftan.|
