@@ -143,6 +143,8 @@ T Stuff 'Em and Stick 'Em|QID|95156|M|66.15,79.62|Z|2548; Riverglades|N|To Ember
 A The Sharpest of Blades|QID|95184|PRE|95156|M|66.15,79.62|Z|2548; Riverglades|N|From Ember Bladewhisper. It needs 8 Solid Sharpening Stones. If you do not have them, check this step off instead of accepting: the guide then skips the hand-in too.|
 T The Sharpest of Blades|QID|95184|M|66.15,79.62|Z|2548; Riverglades|N|To Ember Bladewhisper. Hand over the 8 Solid Sharpening Stones. If you accepted without them, check this step off and abandon the quest.|
 T Foreman's Plight|QID|95943|M|63.39,80.64|Z|2548; Riverglades|N|To Bertrand Ironbrow.|RANK|3|
+; flags: ELITE, optional
+t WANTED: Ghostmaw|QID|95991|M|63.53,85.09|Z|2548; Riverglades|ELITE|N|To Wheatley, the stable master.|RANK|2|
 A High Stakes|QID|96009|PRE|95943|M|63.39,80.64|Z|2548; Riverglades|N|From Bertrand Ironbrow. The wood is at Turner's Logging Camp: collect it on the way to the Twilight's Shroud later.|RANK|3|
 
 ; --- L4. Wild Plains: Terral's Watch, Sleebo, Rog'mar training camps ---
@@ -244,6 +246,8 @@ T Apple of My Eye|QID|95561|M|63.84,82.22|Z|2548; Riverglades|N|To Tessa Dawnbri
 A Fit for a Princess|QID|95913|PRE|95561|M|63.84,82.22|Z|2548; Riverglades|N|From Tessa Dawnbright.|RANK|3|
 C Fit for a Princess|QID|95913|M|53.5,84.1|Z|2548; Riverglades|L|271432 3|N|Loot 3 Coyote Pelts from Plains Coyotes west of the keep, around Sootfur's den (about 1 in 4).|RANK|3|
 T Fit for a Princess|QID|95913|M|63.84,82.22|Z|2548; Riverglades|N|To Tessa Dawnbright.|RANK|3|
+; flags: ELITE, optional
+t WANTED: Ghostmaw|QID|95991|M|63.53,85.09|Z|2548; Riverglades|ELITE|N|To Wheatley, the stable master.|RANK|2|
 A Stepped Out|QID|95961|PRE|95913|M|63.84,82.22|Z|2548; Riverglades|N|From Tessa Dawnbright.|RANK|3|
 r Sell and Repair|ACTIVE|95961^95329|M|64.33,82.01|Z|2548; Riverglades|N|Sell and repair at Paige Armstrong.|
 
