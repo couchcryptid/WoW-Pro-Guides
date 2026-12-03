@@ -172,7 +172,7 @@ A A Few Furs for Friz|QID|94928|PRE|94925|M|59.53,63.97|Z|2548; Riverglades|N|Fr
 A King of the Wild Plains|QID|95986|PRE|95984|M|59.53,63.97|Z|2548; Riverglades|ELITE|N|[color=ff8000]Elite: [/color]From Watcher Cornelius.|RANK|2|
 ; flags: ELITE, optional
 C King of the Wild Plains|QID|95986|AVAILABLE|94829|M|59.41,53.89|Z|2548; Riverglades|L|281052 1|U|271779|ELITE|N|[color=ff8000]Elite: [/color]Use the Tallstrider Call on top of the hill; Ombassa (41) comes in from the east. Clear the lions on the hilltop before you use the call. A player a couple of levels above her can solo her, but it is close: keep a healing potion ready. At her level, bring a second player. The call has a 5 minute cooldown.|S!US|RANK|2|
-R Rog'mar training camps|ACTIVE|95064^95426|M|61.0,41.0|CC|Z|2548; Riverglades|N|Head north to the training camps. Rog'mar itself (around 58,45) is a Horde town: go around it.|
+R Rog'mar training camps|ACTIVE|95064^95426|M|62.0,41.0|CC|Z|2548; Riverglades|N|Head north to the training camps. Rog'mar itself (around 58,45) is a Horde town: go around it.|
 C Preventative Measures|QID|95064|M|59.5,36.9|Z|2548; Riverglades|N|Kill 12 Rog'mar Trainees.|S|
 C Rog'mar Supplies|QID|95426|M|59.9,37.7;61.1,33.4|CS|Z|2548; Riverglades|L|274975 8|N|Loot 8 Rog'mar Supply Crates. Most are among the trainees' tents (first waypoint), a few at the tents further north-east (second). They respawn in about 3 minutes.|
 ; flags: ELITE, optional
