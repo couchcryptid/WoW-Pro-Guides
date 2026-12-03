@@ -194,7 +194,7 @@ C All That's Left|QID|94858|M|53.1,44.6|Z|2548; Riverglades|L|266252 1|N|Kill Co
 T All That's Left|QID|94858|M|52.79,42.35|Z|2548; Riverglades|N|To Farmer Elbrim.|
 A Biting the Hand|QID|94961|M|47.31,51.41|Z|2548; Riverglades|N|From Fuzzle, caged in the tower in Sunnyglade. If the cage is empty someone is escorting him; come back in a few minutes.|
 C Biting the Hand|QID|94961|M|46.9,48.3|Z|2548; Riverglades|L|267073 20|N|Loot 20 Twilight Finger Bones from any Sunnyglade cultist (about 1 in 6).|S|
-C Scraps of Knowledge|QID|94879|M|46.2,48.6|Z|2548; Riverglades|L|266424 5|N|Loot 5 Twilight Pages: small white sheets on crates, tables and other furniture in the ruined houses.|
+C Scraps of Knowledge|QID|94879|M|46.2,48.6|Z|2548; Riverglades|L|266424 5|N|Loot 5 Twilight Pages: small white sheets lying on crates, tables and other objects around Sunnyglade, indoors and out.|
 C Biting the Hand|QID|94961|M|46.9,48.3|Z|2548; Riverglades|L|267073 20|N|Loot 20 Twilight Finger Bones from any Sunnyglade cultist (about 1 in 6).|US|
 C Curious Trinkets|QID|94881|M|51.3,45.5;46.9,48.3|CS|Z|2548; Riverglades|L|266425 25|N|Loot 25 Twilight Charms from Twilight Shadowmancers and Neophytes only (about 1 in 5). This is the long one: plan on about 125 kills. They are at Elbrim's Farm, which you cross first (first waypoint), and all through Sunnyglade (second).|US|
 C Saving Sunnyglade|QID|94877|M|51.3,45.5;46.9,48.3|CS|Z|2548; Riverglades|N|Kill 8 Twilight Raiders, 8 Twilight Shadowmancers and 8 Twilight Neophytes in Sunnyglade. They are at Elbrim's Farm, which you cross first (first waypoint), and all through Sunnyglade (second).|US|
