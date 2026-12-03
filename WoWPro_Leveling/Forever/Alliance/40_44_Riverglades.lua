@@ -176,7 +176,7 @@ R Rog'mar training camps|ACTIVE|95064^95426|M|62.0,41.0|CC|Z|2548; Riverglades|N
 C Preventative Measures|QID|95064|M|59.5,36.9|Z|2548; Riverglades|N|Kill 12 Rog'mar Trainees.|S|
 C Rog'mar Supplies|QID|95426|M|59.9,37.7;61.1,33.4|CS|Z|2548; Riverglades|L|274975 8|N|Loot 8 Rog'mar Supply Crates. Most are among the trainees' tents (first waypoint), a few at the tents further north-east (second). They respawn in about 3 minutes. Watch for Blademaster Kaijo (42, elite): he patrols right past the first waypoint.|
 ; flags: ELITE, optional
-C WANTED: Blademaster Kaijo|QID|95912|AVAILABLE|94829|M|57.58,35.26;59.66,41.56|CS|Z|2548; Riverglades|L|271425 1|ELITE|N|[color=ff8000]Elite: [/color]Kaijo (42) patrols between these two points. One report calls him an easy solo for a level 40 druid: try him if he is up, or leave him for the second pass.|T|Blademaster Kaijo|S!US|RANK|2|
+C WANTED: Blademaster Kaijo|QID|95912|AVAILABLE|94829|M|57.58,35.26;59.66,41.56|CS|Z|2548; Riverglades|L|271425 1|ELITE|N|[color=ff8000]Elite: [/color]Kaijo (42) patrols between these two points. Two players can kill him easily, so find a partner rather than soloing him. Try him if he is up, or leave him for the second pass.|T|Blademaster Kaijo|S!US|RANK|2|
 C Preventative Measures|QID|95064|M|59.5,36.9|Z|2548; Riverglades|N|Kill 12 Rog'mar Trainees.|US|
 
 ; --- L5. Elbrim's Farm and Sunnyglade ---
